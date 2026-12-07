@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8fc">
+  <meta name="description" content="Explore early-career roles from a curated fictional job feed.">
+  <title>FirstStep — Early-career jobs</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="FirstStep home"><span class="brand-mark">↗</span>firststep<span class="brand-dot">.</span></a>
+    <span class="topbar-note">A clearer first step in your career</span>
+    <a class="top-link" href="#jobs">Explore roles <span aria-hidden="true">↓</span></a>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> YOUR NEXT CHAPTER STARTS HERE</div>
+        <h1 id="hero-title">Find a role<br>that <span>fits your start.</span></h1>
+        <p class="hero-description">A focused feed of early-career opportunities. Search by role, narrow by city, and spend less time scrolling.</p>
+        <a class="hero-cta" href="#jobs">Explore the feed <span aria-hidden="true">↘</span></a>
+        <div class="hero-proof"><span class="proof-avatars" aria-hidden="true"><i>✳</i><i>✦</i><i>●</i></span><span>Curated for your first move</span></div>
+      </div>
+      <div class="hero-visual" aria-label="Illustration of a job search dashboard">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="spark spark-one">✳</div><div class="spark spark-two">✦</div><div class="spark spark-three">✳</div>
+        <div class="float-card float-top"><span class="float-icon lilac">✦</span><span><b>Good things ahead</b><small>One search at a time</small></span></div>
+        <div class="search-illustration">
+          <div class="illus-top"><span class="illus-brand"><b></b> firststep</span><span class="illus-menu">•••</span></div>
+          <div class="illus-title">Your next role,<br><em>within reach.</em></div>
+          <div class="illus-input"><span>⌕</span> Search roles <span class="illus-arrow">↗</span></div>
+          <div class="illus-chips"><span>Engineering</span><span>Design</span><span>Product</span></div>
+          <div class="illus-result"><div class="result-logo purple">Q</div><div><b>Associate Engineer</b><small>Quanta AI · Bengaluru</small></div><span class="result-save">♡</span></div>
+          <div class="illus-result second"><div class="result-logo peach">✳</div><div><b>Product Intern</b><small>Northstar · Pune</small></div><span class="result-save">♡</span></div>
+        </div>
+        <div class="float-card float-bottom"><span class="float-icon mint">✓</span><span><b>Your kind of opportunity</b><small>Made for early careers</small></span></div>
+      </div>
+    </section>
+
+    <section class="feed-section" id="jobs" aria-labelledby="feed-title">
+      <div class="section-heading">
+        <div><div class="eyebrow section-eyebrow">THE OPPORTUNITY BOARD</div><h2 id="feed-title">A good place to <span>begin.</span></h2></div>
+        <p>Small steps. Real possibilities.<br>Find the one that feels right.</p>
+      </div>
+      <div class="search-panel">
+        <label class="search-field"><span class="search-icon" aria-hidden="true">⌕</span><span class="sr-only">Search roles</span><input id="role-search" type="search" placeholder="Role, skill, or keyword" autocomplete="off"><kbd>⌘ K</kbd></label>
+        <label class="city-field"><span aria-hidden="true">⌖</span><span class="sr-only">Filter by city</span><select id="city-filter"><option value="">All cities</option></select></label>
+        <button id="clear-filters" class="clear-button" type="button">Clear</button>
+      </div>
+      <div class="feed-meta"><p id="result-count" aria-live="polite">Loading opportunities…</p><span class="fresh-label"><i></i> EARLY CAREER</span></div>
+      <div id="job-list" class="job-grid" aria-live="polite"></div>
+      <div id="empty-state" class="empty-state" hidden><span>⌕</span><h3>No matches just yet</h3><p>Try another keyword or choose a different city.</p><button id="reset-empty" type="button">Clear filters</button></div>
+      <div class="data-note">A thoughtfully organized sample feed <span>·</span> Listings in this demo are fictional.</div>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brand footer-brand" href="#top"><span class="brand-mark">↗</span>firststep<span class="brand-dot">.</span></a><p>A little closer to what’s next.</p><a href="#top" class="back-top">Back to top ↑</a></footer>
+  <script src="app.js" defer></script>
+</body>
+</html>

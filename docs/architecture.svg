@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">FirstStep project architecture</title>
+  <desc id="desc">The shared fictional jobs JSON dataset feeds both the static JavaScript frontend and Python search API. The backend exposes a GET jobs endpoint.</desc>
+  <rect width="1200" height="320" rx="22" fill="#f7f8fc"/>
+  <text x="56" y="58" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2" fill="#6752d8">SMALL, SHARED, EASY TO FOLLOW</text>
+  <text x="56" y="92" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#22243b">One dataset. Two ways to explore it.</text>
+  <rect x="57" y="139" width="285" height="116" rx="15" fill="#fff" stroke="#e5e4ef"/>
+  <rect x="77" y="158" width="38" height="38" rx="10" fill="#eeeaff"/>
+  <text x="88" y="183" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#6550d1">{ }</text>
+  <text x="128" y="174" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#22243b">jobs.json</text>
+  <text x="128" y="193" font-family="Arial,sans-serif" font-size="10" fill="#85879a">325 fictional job posts</text>
+  <text x="78" y="226" font-family="Arial,sans-serif" font-size="10" fill="#85879a">Shared source for both experiences</text>
+  <path d="M342 196h69m-11-9 11 9-11 9" fill="none" stroke="#a7a1cc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M378 196v-55h33m-11-9 11 9-11 9M378 196v55h33m-11-9 11 9-11 9" fill="none" stroke="#a7a1cc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="425" y="121" width="310" height="85" rx="15" fill="#fff" stroke="#e5e4ef"/>
+  <rect x="445" y="140" width="38" height="38" rx="10" fill="#e2f3eb"/>
+  <text x="457" y="165" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#579579">UI</text>
+  <text x="496" y="154" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#22243b">Responsive web feed</text>
+  <text x="496" y="173" font-family="Arial,sans-serif" font-size="10" fill="#85879a">Vanilla HTML, CSS &amp; JavaScript</text>
+  <rect x="425" y="221" width="310" height="85" rx="15" fill="#fff" stroke="#e5e4ef"/>
+  <rect x="445" y="240" width="38" height="38" rx="10" fill="#fff0d9"/>
+  <text x="456" y="265" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#ba8a38">Py</text>
+  <text x="496" y="254" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#22243b">Python search service</text>
+  <text x="496" y="273" font-family="Arial,sans-serif" font-size="10" fill="#85879a">Feed functions + GET /jobs JSON</text>
+  <path d="M735 163h81m-11-9 11 9-11 9M735 263h81m-11-9 11 9-11 9" fill="none" stroke="#a7a1cc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="830" y="139" width="313" height="116" rx="15" fill="#292443"/>
+  <text x="856" y="175" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.4" fill="#c7c0f3">FILTER · NORMALIZE · SORT</text>
+  <text x="856" y="207" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#fff">Useful matches,</text>
+  <text x="856" y="230" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#d7ceff">on any screen.</text>
+</svg>

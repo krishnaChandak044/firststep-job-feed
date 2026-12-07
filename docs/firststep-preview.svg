@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+  <title id="title">FirstStep early-career job feed interface preview</title>
+  <desc id="desc">A vector preview of the FirstStep job search page, showing a mobile-friendly landing page, keyword and city filters, and sample job cards.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f7f8fc"/><stop offset="1" stop-color="#f2f0ff"/></linearGradient>
+    <linearGradient id="hero" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#292443"/><stop offset="1" stop-color="#5645b4"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-30%" width="140%" height="170%"><feDropShadow dx="0" dy="13" stdDeviation="16" flood-color="#393461" flood-opacity=".11"/></filter>
+  </defs>
+  <rect width="1440" height="900" rx="28" fill="url(#bg)"/>
+  <rect x="36" y="28" width="1368" height="844" rx="22" fill="#fff"/>
+  <rect x="36" y="28" width="1368" height="68" rx="22" fill="#fff"/>
+  <path d="M36 96h1368" stroke="#ececf4"/>
+  <rect x="78" y="48" width="30" height="30" rx="9" fill="#6752d8"/>
+  <path d="m87 69 12-13m-11 0h11v11" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="118" y="70" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#22243b">firststep<tspan fill="#f29b77">.</tspan></text>
+  <text x="663" y="68" font-family="Arial,sans-serif" font-size="13" fill="#85879a">A clearer first step in your career</text>
+  <text x="1267" y="68" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#6752d8">Explore roles ↓</text>
+  <rect x="36" y="96" width="1368" height="344" fill="url(#hero)"/>
+  <circle cx="1132" cy="263" r="178" fill="none" stroke="#988de3" stroke-opacity=".28"/>
+  <circle cx="1132" cy="263" r="139" fill="none" stroke="#c7c0f3" stroke-opacity=".28" stroke-dasharray="5 9"/>
+  <text x="102" y="158" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2" fill="#c7c0f3">✦  YOUR NEXT CHAPTER STARTS HERE</text>
+  <text x="102" y="228" font-family="Arial,sans-serif" font-size="48" font-weight="700" letter-spacing="-2" fill="#fff">Find a role that</text>
+  <text x="102" y="285" font-family="Arial,sans-serif" font-size="48" font-weight="700" letter-spacing="-2" fill="#d7ceff">fits your start.</text>
+  <text x="103" y="324" font-family="Arial,sans-serif" font-size="15" fill="#dedcf0">Search early-career roles by keyword and city.</text>
+  <rect x="102" y="350" width="174" height="44" rx="10" fill="#fff"/>
+  <text x="122" y="378" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#5544bd">Explore the feed  ↘</text>
+  <g filter="url(#shadow)">
+    <rect x="913" y="143" width="336" height="236" rx="18" fill="#fff"/>
+    <text x="936" y="171" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#6752d8">firststep  ·  OPPORTUNITY BOARD</text>
+    <text x="936" y="205" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#22243b">Your next role,</text>
+    <text x="936" y="231" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#6752d8">within reach.</text>
+    <rect x="936" y="248" width="288" height="34" rx="8" fill="#f8f7fc" stroke="#edecf4"/>
+    <text x="950" y="270" font-family="Arial,sans-serif" font-size="10" fill="#9999a9">⌕  Search roles</text>
+    <rect x="936" y="295" width="288" height="1" fill="#efedf5"/>
+    <rect x="936" y="307" width="28" height="28" rx="8" fill="#eeeaff"/>
+    <text x="946" y="326" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#6752d8">Q</text>
+    <text x="975" y="319" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#292b40">Associate Engineer</text>
+    <text x="975" y="333" font-family="Arial,sans-serif" font-size="9" fill="#85879a">Quanta AI · Bengaluru</text>
+    <rect x="936" y="344" width="71" height="20" rx="10" fill="#f0eefc"/>
+    <text x="949" y="358" font-family="Arial,sans-serif" font-size="8" fill="#6656bd">Bengaluru</text>
+    <rect x="1013" y="344" width="77" height="20" rx="10" fill="#f4f3f8"/>
+    <text x="1026" y="358" font-family="Arial,sans-serif" font-size="8" fill="#727488">Fresher friendly</text>
+  </g>
+  <text x="104" y="488" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="2" fill="#6752d8">THE OPPORTUNITY BOARD</text>
+  <text x="104" y="531" font-family="Arial,sans-serif" font-size="31" font-weight="700" letter-spacing="-1" fill="#22243b">A good place to <tspan fill="#6752d8">begin.</tspan></text>
+  <rect x="104" y="558" width="1232" height="65" rx="12" fill="#fff" stroke="#e9eaf2"/>
+  <rect x="116" y="570" width="790" height="41" rx="8" fill="#fafaff"/>
+  <text x="133" y="596" font-family="Arial,sans-serif" font-size="17" fill="#6752d8">⌕</text>
+  <text x="158" y="595" font-family="Arial,sans-serif" font-size="11" fill="#9999a9">Role, skill, or keyword</text>
+  <rect x="917" y="570" width="233" height="41" rx="8" fill="#fafaff"/>
+  <text x="934" y="596" font-family="Arial,sans-serif" font-size="16" fill="#6752d8">⌖</text>
+  <text x="957" y="595" font-family="Arial,sans-serif" font-size="11" fill="#4c4d60">All cities</text>
+  <text x="1265" y="595" font-family="Arial,sans-serif" font-size="11" font-weight="700" fill="#85879a">Clear</text>
+  <text x="104" y="652" font-family="Arial,sans-serif" font-size="11" fill="#85879a">206 opportunities to explore</text>
+  <circle cx="1274" cy="648" r="4" fill="#6ab795"/>
+  <text x="1286" y="652" font-family="Arial,sans-serif" font-size="9" font-weight="700" letter-spacing="1" fill="#5c9b82">EARLY CAREER</text>
+  <g filter="url(#shadow)">
+    <rect x="104" y="671" width="390" height="150" rx="12" fill="#fff" stroke="#e9eaf2"/>
+    <rect x="516" y="671" width="390" height="150" rx="12" fill="#fff" stroke="#e9eaf2"/>
+    <rect x="928" y="671" width="390" height="150" rx="12" fill="#fff" stroke="#e9eaf2"/>
+  </g>
+  <rect x="123" y="691" width="38" height="38" rx="10" fill="#eeeaff"/><text x="137" y="716" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#6550d1">O</text>
+  <text x="425" y="707" font-family="Arial,sans-serif" font-size="9" fill="#9999a9">1 wk ago</text>
+  <text x="123" y="758" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#22243b">Associate Product Manager</text>
+  <text x="123" y="778" font-family="Arial,sans-serif" font-size="10" fill="#85879a">Orbit Retail</text>
+  <rect x="123" y="790" width="71" height="18" rx="5" fill="#f0eefc"/><text x="134" y="803" font-family="Arial,sans-serif" font-size="8" fill="#6656bd">Gurugram</text>
+  <rect x="201" y="790" width="63" height="18" rx="5" fill="#f6f5fb"/><text x="212" y="803" font-family="Arial,sans-serif" font-size="8" fill="#67697f">Internship</text>
+  <rect x="535" y="691" width="38" height="38" rx="10" fill="#ffeadb"/><text x="550" y="716" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#cb815f">L</text>
+  <text x="837" y="707" font-family="Arial,sans-serif" font-size="9" fill="#9999a9">1 wk ago</text>
+  <text x="535" y="758" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#22243b">Graphic Designer Intern</text>
+  <text x="535" y="778" font-family="Arial,sans-serif" font-size="10" fill="#85879a">Lotus Health</text>
+  <rect x="535" y="790" width="58" height="18" rx="5" fill="#f0eefc"/><text x="546" y="803" font-family="Arial,sans-serif" font-size="8" fill="#6656bd">Mumbai</text>
+  <rect x="600" y="790" width="63" height="18" rx="5" fill="#f6f5fb"/><text x="611" y="803" font-family="Arial,sans-serif" font-size="8" fill="#67697f">1–3 years</text>
+  <rect x="947" y="691" width="38" height="38" rx="10" fill="#e2f3eb"/><text x="961" y="716" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#579579">A</text>
+  <text x="1249" y="707" font-family="Arial,sans-serif" font-size="9" fill="#9999a9">2 wks ago</text>
+  <text x="947" y="758" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#22243b">Data Analyst</text>
+  <text x="947" y="778" font-family="Arial,sans-serif" font-size="10" fill="#85879a">Acme Labs</text>
+  <rect x="947" y="790" width="48" height="18" rx="5" fill="#f0eefc"/><text x="958" y="803" font-family="Arial,sans-serif" font-size="8" fill="#6656bd">Pune</text>
+  <rect x="1002" y="790" width="63" height="18" rx="5" fill="#f6f5fb"/><text x="1013" y="803" font-family="Arial,sans-serif" font-size="8" fill="#67697f">0–2 years</text>
+</svg>
