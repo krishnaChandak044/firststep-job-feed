@@ -4,3 +4,22 @@
 @media(max-width:620px){.topbar{height:64px;padding:0 20px}.brand{font-size:19px}.topbar-note{display:none}.hero{display:block;padding:56px 23px 38px;min-height:0}.hero h1{font-size:52px;letter-spacing:-3.5px;margin-top:20px}.hero-description{font-size:14px;max-width:390px}.hero-proof{margin-top:24px}.hero-visual{min-height:330px;margin:25px -5px 0;transform:scale(.88)}.orbit{width:330px;height:330px}.orbit-two{width:260px;height:260px}.float-top{right:-1px;top:25px}.float-bottom{left:-1px;bottom:20px}.feed-section{padding:54px 18px 45px}.section-heading{align-items:start;display:block;margin-bottom:22px}.section-heading h2{font-size:30px}.section-heading>p{text-align:left;margin-top:8px;font-size:10px}.search-panel{grid-template-columns:1fr auto;gap:7px;padding:8px}.search-field{grid-column:1/-1}.city-field{height:40px}.clear-button{height:40px}.job-grid{grid-template-columns:1fr;gap:9px}.job-card{padding:15px}.feed-meta{margin-top:20px}.footer{padding:22px;gap:8px;flex-wrap:wrap}.footer p{order:3;width:100%;margin:4px 0 0}.data-note{line-height:1.7}.fresh-label{font-size:7px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
 .load-error{grid-column:1/-1;padding:22px;border:1px solid #f2d7cc;border-radius:10px;background:#fff7f3;color:#945f4a;font-size:12px;line-height:1.6}.load-error code{font-size:11px}
+.apply-link{border:0;background:transparent;padding:0;font:700 10px "DM Sans",sans-serif;cursor:pointer}
+.role-dialog{position:fixed;inset:0;margin:auto;width:min(480px,calc(100% - 32px));padding:30px;border:1px solid #ebe9f4;border-radius:18px;background:#fff;color:var(--ink);box-shadow:0 25px 90px rgba(30,27,64,.25)}
+.role-dialog::backdrop{background:rgba(28,26,48,.48);backdrop-filter:blur(4px)}
+.role-dialog[open]{animation:dialog-enter .18s ease-out}
+@keyframes dialog-enter{from{opacity:0;transform:translateY(8px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}
+.dialog-close-icon{position:absolute;top:17px;right:17px;width:34px;height:34px;border:1px solid var(--line);border-radius:9px;background:#fff;color:var(--muted);font-size:21px;line-height:1;cursor:pointer}
+.dialog-kicker{color:var(--violet);font-size:9px;font-weight:700;letter-spacing:1.5px}
+.role-dialog h2{font:700 25px Manrope,sans-serif;letter-spacing:-.8px;margin:19px 40px 5px 0}
+.dialog-company{margin:0;color:var(--muted);font-size:13px}
+.dialog-facts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:25px 0}
+.dialog-fact{padding:13px;border:1px solid var(--line);border-radius:9px;background:#fcfbff}
+.dialog-fact dt{font-size:9px;color:var(--muted);margin-bottom:6px}
+.dialog-fact dd{font-size:12px;font-weight:700;margin:0}
+.sample-notice{padding:13px 14px;border-radius:9px;background:#f2f0ff;color:#6256a1;font-size:11px;line-height:1.6}
+.sample-notice b{display:block;color:#3d356a;margin-bottom:3px}
+.dialog-done{margin-top:21px;width:100%;height:43px;border:0;border-radius:9px;background:var(--violet);color:white;font:700 12px "DM Sans",sans-serif;cursor:pointer}
+.dialog-done:hover{background:var(--violet-dark)}
+@media(max-width:620px){.role-dialog{padding:25px 21px}.role-dialog h2{font-size:22px}}
+@media(prefers-reduced-motion:reduce){.role-dialog[open]{animation:none}}

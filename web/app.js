@@ -10,6 +10,9 @@ const citySelect = document.querySelector("#city-filter");
 const list = document.querySelector("#job-list");
 const count = document.querySelector("#result-count");
 const empty = document.querySelector("#empty-state");
+const roleDialog = document.querySelector("#role-dialog");
+const roleDialogClose = document.querySelector("#role-dialog-close");
+const roleDialogDone = document.querySelector("#role-dialog-done");
 let fresherJobs = [];
 
 function normalizeCity(city) {
@@ -89,14 +92,24 @@ function render() {
     const company = escapeHtml(job.company || "Company");
     const jobCity = escapeHtml(job.city || "Location not listed");
     const experience = escapeHtml(job.experience || "Early career");
-    const link = escapeHtml(job.url || "#");
     return `<article class="job-card">
       <div class="job-card-top"><div class="company-mark" style="background:${background};color:${foreground}">${companyInitial}</div><span class="job-posted">${escapeHtml(relativeDate(job.posted_on))}</span></div>
       <h3 class="job-title">${title}</h3><p class="company-name">${company}</p>
       <div class="job-tags"><span class="job-tag city-tag">⌖ ${jobCity}</span><span class="job-tag">${experience}</span></div>
-      <div class="job-card-bottom"><span class="experience">Fresher friendly</span><a class="apply-link" href="${link}" target="_blank" rel="noopener noreferrer">View role ↗</a></div>
+      <div class="job-card-bottom"><span class="experience">Fresher friendly</span><button class="apply-link" type="button" data-job-id="${escapeHtml(job.id)}">View details ↗</button></div>
     </article>`;
   }).join("");
+}
+
+function showRoleDetails(job) {
+  if (!job) return;
+  document.querySelector("#role-dialog-title").textContent = job.title || "Untitled role";
+  document.querySelector("#role-dialog-company").textContent = job.company || "Company not listed";
+  document.querySelector("#role-dialog-city").textContent = job.city || "Location not listed";
+  document.querySelector("#role-dialog-experience").textContent = job.experience || "Early career";
+  document.querySelector("#role-dialog-date").textContent = job.posted_on ? new Intl.DateTimeFormat("en", { dateStyle: "long" }).format(new Date(`${job.posted_on}T00:00:00`)) : "Not listed";
+  if (typeof roleDialog.showModal === "function") roleDialog.showModal();
+  else roleDialog.setAttribute("open", "");
 }
 
 function populateCities() {
@@ -119,6 +132,16 @@ async function initialize() {
 
 searchInput.addEventListener("input", render);
 citySelect.addEventListener("change", render);
+list.addEventListener("click", event => {
+  const button = event.target.closest("button[data-job-id]");
+  if (!button) return;
+  showRoleDetails(fresherJobs.find(job => String(job.id) === button.dataset.jobId));
+});
+roleDialogClose.addEventListener("click", () => roleDialog.close());
+roleDialogDone.addEventListener("click", () => roleDialog.close());
+roleDialog.addEventListener("click", event => {
+  if (event.target === roleDialog) roleDialog.close();
+});
 document.querySelector("#clear-filters").addEventListener("click", () => {
   searchInput.value = "";
   citySelect.value = "";
